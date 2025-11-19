@@ -1,0 +1,31 @@
+year,make,model,trim,body,transmission,vin,state,condition,odometer,color,interior,seller,mmr,sellingprice,saledate,make_model,price_diff,price_diff_pct
+2005,Chevrolet,Silverado 3500,LS,Crew Cab,automatic,1gcjk33255f879996,ne,21.0,378315.0,green,gray,columbus united fcu,75.0,6100.0,2014-12-18 04:00:00+00:00,Chevrolet Silverado 3500,6025.0,8033.333333333333
+2003,Lincoln,Town Car,Executive,Sedan,automatic,1lnhm81w73y604221,fl,36.0,266564.0,red,beige,autonation ford bradenton,25.0,1800.0,2015-02-03 02:00:00+00:00,Lincoln Town Car,1775.0,7100.0
+2005,,,,,,1fmzu72k85ua28756,ga,32.0,279103.0,white,—,ge fleet services for itself/servicer,25.0,1500.0,2015-01-19 21:10:00+00:00,nan nan,1475.0,5900.0
+2003,Chevrolet,Astro Cargo,Base,Minivan,automatic,1gcdm19x23b104848,ca,,254730.0,white,—,executive enterprises auto wholesale inc,25.0,1400.0,2014-12-17 03:30:00+00:00,Chevrolet Astro Cargo,1375.0,5500.0
+2004,Ford,F-150 Heritage,XL,Regular Cab,,2ftrf17224ca37472,nc,3.0,265521.0,white,gray,crossroads ford of kernersville inc,25.0,1300.0,2015-01-25 17:00:00+00:00,Ford F-150 Heritage,1275.0,5100.0
+2005,Hyundai,Sonata,GL,Sedan,automatic,kmhwf25s75a174157,fl,25.0,201112.0,silver,gray,autonation toyota scion weston,50.0,2000.0,2015-01-13 02:00:00+00:00,Hyundai Sonata,1950.0,3900.0
+2009,,,,,automatic,1fdsx20559eb30332,ga,27.0,301622.0,white,gray,ge fleet services for itself/servicer,175.0,6400.0,2015-02-09 21:10:00+00:00,nan nan,6225.0,3557.142857142857
+1999,BMW,3 Series,323i,Convertible,automatic,wbabj833xxem24256,nc,27.0,186907.0,silver,gray,atlantic coast remarketing inc/asf,50.0,1800.0,2015-02-15 17:30:00+00:00,BMW 3 Series,1750.0,3500.0
+2000,Chevrolet,Tahoe,LS,SUV,automatic,1gnec13t4yj164096,sc,,347449.0,white,gray,five star florence llc,25.0,900.0,2014-12-18 02:00:00+00:00,Chevrolet Tahoe,875.0,3500.0
+2003,Chevrolet,Impala,Base,Sedan,automatic,2g1wf52e539388554,la,,268796.0,gray,gray,riverland chrysler dodge jeep inc,25.0,800.0,2014-12-17 02:30:00+00:00,Chevrolet Impala,775.0,3100.0
+2001,Kia,Optima,SE,Sedan,automatic,knagd126315041248,ga,22.0,255003.0,gray,gray,nalley honda,25.0,700.0,2014-12-30 05:00:00+00:00,Kia Optima,675.0,2700.0
+2002,Ford,F-150,XLT,SuperCab,,1ftrx18w42na34322,ga,19.0,271494.0,white,gray,tdaf remarketing,125.0,3300.0,2015-03-04 18:00:00+00:00,Ford F-150,3175.0,2540.0
+2009,Ford,F-150,XL,SuperCab,,1ftrx12w29fa86240,ga,19.0,269573.0,white,gray,cure inc,150.0,3900.0,2015-01-26 21:10:00+00:00,Ford F-150,3750.0,2500.0
+1998,Mercedes-Benz,C-Class,C230,Sedan,automatic,wdbha23g9wa575994,ga,29.0,230488.0,black,tan,mercedes benz of buckhead,50.0,1300.0,2015-01-13 05:00:00+00:00,Mercedes-Benz C-Class,1250.0,2500.0
+2000,Chrysler,LHS,Base,Sedan,automatic,2c3hc56g3yh231210,nc,19.0,223937.0,blue,beige,hendrick motors of charlotte,25.0,650.0,2015-01-13 22:30:00+00:00,Chrysler LHS,625.0,2500.0
+2014,Ford,E-Series Van,E-250,E-Series Van,automatic,1ftne2ew6eda13643,tx,41.0,31886.0,white,gray,u-haul,20800.0,1.0,2015-02-11 19:00:00+00:00,Ford E-Series Van,-20799.0,-99.9951923076923
+2002,Ford,F-350 Super Duty,XLT,Crew Cab,,1ftsw31f52ed16477,ca,2.0,,white,gray,laa leasing,7850.0,1.0,2015-02-04 20:00:00+00:00,Ford F-350 Super Duty,-7849.0,-99.98726114649682
+2003,Mercedes-Benz,E-Class,E500,Sedan,automatic,wdbuf70j73a269529,ga,21.0,1.0,black,black,peoples credit company inc,7325.0,1.0,2015-01-06 01:30:00+00:00,Mercedes-Benz E-Class,-7324.0,-99.9863481228669
+1995,Isuzu,Rodeo,LS,SUV,,4s2cm58v9s4375559,va,1.0,254132.0,red,gray,automotive remarketing inc,375.0,1.0,2015-03-03 17:05:00+00:00,Isuzu Rodeo,-374.0,-99.73333333333333
+2007,Chevrolet,Tahoe,LT,SUV,automatic,1gnfc13087j104928,ga,19.0,1.0,burgundy,black,capital one auto finance,17250.0,300.0,2014-12-23 01:30:00+00:00,Chevrolet Tahoe,-16950.0,-98.26086956521739
+2004,Dodge,Ram Pickup 1500,SRT-10,Regular Cab,,3d3ha16hx4g185198,ca,1.0,1.0,silver,black,nextgear capital,20700.0,400.0,2015-02-23 21:00:00+00:00,Dodge Ram Pickup 1500,-20300.0,-98.06763285024155
+2011,Ford,F-150,XLT,SuperCrew,automatic,1ftfw1ct6bfb38520,la,1.0,1.0,white,black,enterprise fleet management exchange  inc.,26600.0,600.0,2015-01-27 20:00:00+00:00,Ford F-150,-26000.0,-97.74436090225564
+2013,Dodge,Avenger,SE,Sedan,automatic,1c3cdzab3dn519126,in,1.0,1.0,blue,beige,auto trakk llc,12400.0,300.0,2015-01-27 20:59:00+00:00,Dodge Avenger,-12100.0,-97.58064516129032
+2003,Chevrolet,Silverado 1500,Base,Extended Cab,automatic,2gcek19t831193106,ma,2.0,1.0,green,gray,boch honda west,10100.0,250.0,2015-03-02 18:00:00+00:00,Chevrolet Silverado 1500,-9850.0,-97.52475247524752
+2005,Ford,Mustang,Deluxe,Coupe,automatic,1zvft80n255109966,oh,27.0,1.0,blue,gray,car now acceptance co/columbus,7975.0,200.0,2014-12-31 01:00:00+00:00,Ford Mustang,-7775.0,-97.4921630094044
+2003,Dodge,Ram Pickup 3500,ST,Quad Cab,,3d7lu38c53g792850,ny,,1.0,silver,—,stephens chrslr jeep dodge of grnwich llc,27200.0,700.0,2014-12-18 01:45:00+00:00,Dodge Ram Pickup 3500,-26500.0,-97.42647058823529
+2009,,,,,automatic,2fahp71v99x109403,fl,2.0,1.0,white,gray,palm beach county sheriff's office,3825.0,100.0,2015-02-02 17:33:00+00:00,nan nan,-3725.0,-97.38562091503267
+2008,Ford,Ranger,XLT,SuperCab,automatic,1ftyr44e88pa84349,ga,19.0,1.0,blue,gray,ford motor credit company llc,14400.0,400.0,2015-02-16 17:30:00+00:00,Ford Ranger,-14000.0,-97.22222222222221
+2013,Ford,Transit Connect,Cargo Van XLT,Minivan,automatic,nm0ls6bn4dt175310,az,1.0,1.0,white,gray,cox fleet,17250.0,500.0,2015-01-07 05:30:00+00:00,Ford Transit Connect,-16750.0,-97.10144927536231
+2008,Chrysler,PT Cruiser,Touring,Wagon,automatic,3a8fy58b48t155048,hi,25.0,90335.0,white,gray,first hawaiian bank,3425.0,100.0,2015-02-24 08:00:00+00:00,Chrysler PT Cruiser,-3325.0,-97.08029197080292
